@@ -6,6 +6,7 @@
   "engines": {
     "node": ">=20.0.0"
   },
+  "packageManager": "pnpm@10.34.10",
   "scripts": {
     "build": "next build",
     "dev": "next dev",
@@ -36,7 +37,7 @@
     "backup": "node node_modules/tsx/dist/cli.mjs scripts/backup-db.ts",
     "backup:full": "node node_modules/tsx/dist/cli.mjs scripts/backup-signs-structured.ts",
     "restore": "node node_modules/tsx/dist/cli.mjs scripts/restore-db.ts",
-    "security:audit": "pnpm audit --audit-level=critical",
+    "security:audit": "pnpm audit --audit-level=low",
     "security:check": "bash .github/scripts/check-secrets.sh",
     "security:full": "pnpm run security:audit && pnpm run security:check && pnpm run lint && pnpm run test",
     "security:generate-jwt": "node -e \"console.log(require('crypto').randomBytes(32).toString('hex'))\""
@@ -126,9 +127,9 @@
     "brace-expansion": ">=5.0.12",
     "brace-expansion@1": ">=1.1.18",
     "brace-expansion@2": ">=2.0.1",
-    "minimatch": ">=11.0.5",
+    "minimatch": "^11.0.11",
     "deepmerge": "4.1.2",
-    "glob": ">=14.0.4",
+    "glob": "^14.0.8",
     "sharp": ">=0.35.5",
     "body-parser": ">=2.4.0",
     "browserslist": ">=4.28.9",
@@ -138,13 +139,15 @@
     "vitest": "4.1.12",
     "@vitest/mocker": "4.1.12",
     "@vitest/ui": "4.1.12",
-    "vite": "8.3.5",
+    "vite": "8.4.2",
     "launch-editor": ">=2.14.2",
     "zod": ">=4.6.7",
     "next": "15.5.29",
     "proxy-addr": ">=2.0.8",
     "source-map-js": ">=1.2.2",
-    "@modelcontextprotocol/sdk": ">=1.31.0"
+    "@modelcontextprotocol/sdk": ">=1.31.0",
+    "ws@8": "^8.23.0",
+    "terser@5": "^5.51.3"
   },
   "resolutions": {
     "path-to-regexp": ">=8.0.0",
@@ -161,9 +164,9 @@
     "brace-expansion": ">=5.0.12",
     "brace-expansion@1": ">=1.1.18",
     "brace-expansion@2": ">=2.0.1",
-    "minimatch": ">=11.0.5",
+    "minimatch": "^11.0.11",
     "deepmerge": "4.1.2",
-    "glob": ">=14.0.4",
+    "glob": "^14.0.8",
     "sharp": ">=0.35.5",
     "body-parser": ">=2.4.0",
     "browserslist": ">=4.28.9",
@@ -173,13 +176,15 @@
     "vitest": "4.1.12",
     "@vitest/mocker": "4.1.12",
     "@vitest/ui": "4.1.12",
-    "vite": "8.3.5",
+    "vite": "8.4.2",
     "launch-editor": ">=2.14.2",
     "zod": ">=4.6.7",
     "next": "15.5.29",
     "proxy-addr": ">=2.0.8",
     "source-map-js": ">=1.2.2",
-    "@modelcontextprotocol/sdk": ">=1.31.0"
+    "@modelcontextprotocol/sdk": ">=1.31.0",
+    "ws@8": "^8.23.0",
+    "terser@5": "^5.51.3"
   },
   "pnpm": {
     "overrides": {
@@ -197,9 +202,9 @@
       "brace-expansion": ">=5.0.12",
       "brace-expansion@1": ">=1.1.18",
       "brace-expansion@2": ">=2.0.1",
-      "minimatch": ">=11.0.5",
-    "deepmerge": "4.1.2",
-    "glob": ">=14.0.4",
+      "minimatch": "^11.0.11",
+      "deepmerge": "4.1.2",
+      "glob": "^14.0.8",
       "sharp": ">=0.35.5",
       "body-parser": ">=2.4.0",
       "browserslist": ">=4.28.9",
@@ -209,13 +214,15 @@
       "vitest": "4.1.12",
       "@vitest/mocker": "4.1.12",
       "@vitest/ui": "4.1.12",
-      "vite": "8.3.5",
+      "vite": "8.4.2",
       "launch-editor": ">=2.14.2",
       "zod": ">=4.6.7",
       "next": "15.5.29",
       "proxy-addr": ">=2.0.8",
       "source-map-js": ">=1.2.2",
-      "@modelcontextprotocol/sdk": ">=1.31.0"
+      "@modelcontextprotocol/sdk": ">=1.31.0",
+      "ws@8": "^8.23.0",
+      "terser@5": "^5.51.3"
     }
   },
   "browserslist": [

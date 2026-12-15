@@ -100,23 +100,21 @@ export async function GET(request: NextRequest) {
       response.headers.set("Expires", "0");
 
       return response;
-    } catch (err: unknown) {
-      console.error("Failed to fetch resources:", err);
-      const maybeErr = typeof err === 'object' && err !== null ? err as { message?: unknown } : undefined;
+    } catch {
+      console.error("Media assets could not be loaded");
       return NextResponse.json(
         {
-          error: typeof maybeErr?.message === 'string' ? maybeErr.message : String(err) || "Failed to fetch assets",
+          error: "Failed to fetch assets",
           assets: []
         },
         { status: 500 }
       );
     }
-  } catch (error: unknown) {
-    console.error("Error in staff media cloudinary API:", error);
-    const maybeErr = typeof error === 'object' && error !== null ? error as { message?: unknown } : undefined;
+  } catch {
+    console.error("Media assets could not be loaded");
     return NextResponse.json(
       {
-        error: typeof maybeErr?.message === 'string' ? maybeErr.message : String(error) || "Failed to fetch assets",
+        error: "Failed to fetch assets",
         assets: []
       },
       { status: 500 }
