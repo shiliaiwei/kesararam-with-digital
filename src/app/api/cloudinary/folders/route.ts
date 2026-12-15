@@ -65,8 +65,8 @@ export async function GET() {
           console.log(`No subfolders in ${folderPath}`);
         }
       }
-    } catch (error) {
-      console.error("Error fetching folders:", error);
+    } catch {
+      console.error("Media folders could not be loaded");
     }
 
     console.log(`Returning ${folders.length} folders`);
@@ -82,12 +82,11 @@ export async function GET() {
     response.headers.set("Expires", "0");
 
     return response;
-  } catch (error: unknown) {
-    console.error("Error in folders API:", error);
-    const maybeErr = typeof error === 'object' && error !== null ? error as { message?: unknown } : undefined;
+  } catch {
+    console.error("Media folders could not be loaded");
     return NextResponse.json(
       { 
-        error: typeof maybeErr?.message === 'string' ? maybeErr.message : String(error) || "Failed to fetch folders",
+        error: "Failed to fetch folders",
         folders: [] 
       },
       { status: 500 }

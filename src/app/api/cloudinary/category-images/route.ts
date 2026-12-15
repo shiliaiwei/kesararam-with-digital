@@ -46,12 +46,11 @@ export async function GET() {
       total: imageUrls.length,
       source: "kwd folder (8 random images)",
     });
-  } catch (error: unknown) {
-    console.error("Error fetching Category images:", error);
-    const maybeErr = typeof error === 'object' && error !== null ? error as { message?: unknown } : undefined;
+  } catch {
+    console.error("Category images could not be loaded");
     return NextResponse.json(
       {
-        error: typeof maybeErr?.message === 'string' ? maybeErr.message : String(error) || "Failed to fetch images",
+        error: "Failed to fetch images",
         details: '',
         images: [],
       },

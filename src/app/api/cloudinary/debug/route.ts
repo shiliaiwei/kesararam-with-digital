@@ -1,10 +1,10 @@
 import { NextResponse } from "next/server";
 import { v2 as cloudinary } from "cloudinary";
+import { getDiagnosticAccessError } from "@/lib/diagnostic-access";
 
 export async function GET() {
-  if (process.env.NODE_ENV === "production") {
-    return NextResponse.json({ error: "Not found" }, { status: 404 });
-  }
+  const accessError = await getDiagnosticAccessError();
+  if (accessError) return accessError;
 
   const config = {
     cloud_name: process.env.NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME || "MISSING",
@@ -33,16 +33,11 @@ export async function GET() {
           public_id: String(r.public_id ?? ""),
           url: String(r.secure_url ?? ""),
         })),
-    });
-    } catch (error) {
-      const msg = error instanceof Error ? error.message : String(error);
-      const errObj = error && typeof error === 'object' ? error as Record<string, unknown> : {};
+    }, { headers: { "Cache-Control": "no-store" } });
+    } catch {
       return NextResponse.json({
         status: "error",
-        config,
-        error: msg,
-        errorDetails: String(errObj.error ?? ""),
-        httpCode: errObj.http_code ?? null,
-      });
+        error: "Cloudinary connection failed",
+      }, { status: 500, headers: { "Cache-Control": "no-store" } });
     }
 }

@@ -94,14 +94,12 @@ export async function GET(request: NextRequest) {
       response.headers.set("Expires", "0");
 
       return response;
-    } catch (err) {
-      const msg = err instanceof Error ? err.message : String(err);
-      console.error("Failed to fetch resources:", msg);
-      return NextResponse.json({ error: msg || "Failed to fetch resources", resources: [] }, { status: 500 });
+    } catch {
+      console.error("Media resources could not be loaded");
+      return NextResponse.json({ error: "Failed to fetch resources", resources: [] }, { status: 500 });
     }
-  } catch (error) {
-    const msg = error instanceof Error ? error.message : String(error);
-    console.error("Error in images API:", msg);
-    return NextResponse.json({ error: msg || "Failed to fetch images", resources: [] }, { status: 500 });
+  } catch {
+    console.error("Media images could not be loaded");
+    return NextResponse.json({ error: "Failed to fetch images", resources: [] }, { status: 500 });
   }
 }

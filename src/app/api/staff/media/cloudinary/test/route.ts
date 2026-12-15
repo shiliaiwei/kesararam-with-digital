@@ -1,10 +1,10 @@
-import { NextRequest, NextResponse } from "next/server";
+import { NextResponse } from "next/server";
 import { v2 as cloudinary } from "cloudinary";
+import { getDiagnosticAccessError } from "@/lib/diagnostic-access";
 
-export async function GET(request: NextRequest) {
-  if (process.env.NODE_ENV === "production") {
-    return NextResponse.json({ error: "Not found" }, { status: 404 });
-  }
+export async function GET() {
+  const accessError = await getDiagnosticAccessError({ allowStaff: true });
+  if (accessError) return accessError;
 
   try {
     // Check environment variables
@@ -31,20 +31,11 @@ export async function GET(request: NextRequest) {
       success: true,
       resourceCount: result.resources?.length || 0,
       resources: result.resources || [],
-    });
-  } catch (error: unknown) {
-    console.error("Cloudinary test error:", error);
-    const maybeErr = typeof error === 'object' && error !== null ? error as { message?: unknown } : undefined;
+    }, { headers: { "Cache-Control": "no-store" } });
+  } catch {
     return NextResponse.json(
-      {
-        config: {
-          cloud_name: process.env.NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME,
-          api_key: process.env.CLOUDINARY_API_KEY ? "SET" : "MISSING",
-          api_secret: process.env.CLOUDINARY_API_SECRET ? "SET" : "MISSING",
-        },
-        error: typeof maybeErr?.message === 'string' ? maybeErr.message : "Cloudinary connection failed",
-      },
-      { status: 500 }
+      { error: "Cloudinary connection failed" },
+      { status: 500, headers: { "Cache-Control": "no-store" } },
     );
   }
 }
