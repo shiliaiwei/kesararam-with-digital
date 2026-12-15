@@ -4,19 +4,15 @@
 
 **The Way of Safety · វិថី សុវត្ថិភាព**
 
-
-
 <br />
 
 <img src="public/brand/image_coverkh.png" alt="Kesararam With Digital Platform Cover" width="100%" />
 
 </div>
 
----
-
 ## Overview
 
-Kesararam With Digital is a bilingual (Khmer and English) digital road safety education platform. Built with Next.js 15, React 19, and Neon Serverless PostgreSQL, Kesararam With Digital digitizes traffic law, road signs, and safe driving theory through interactive curriculum modules, GameKit activities, and real-time classroom challenges for students and educators in Cambodia.
+Kesararam With Digital is a bilingual (Khmer and English) road safety education platform for students and educators in Cambodia. Built with Next.js 15, React 19, and Neon Serverless PostgreSQL, it brings together traffic law, road signs, practice questions, GameKit activities, and live classroom challenges.
 
 ### Platform Preview
 
@@ -24,15 +20,15 @@ Kesararam With Digital is a bilingual (Khmer and English) digital road safety ed
   <table>
     <tr>
       <td width="33.3%" align="center">
-        <strong>🚦 Curriculum & Road Signs</strong><br /><br />
+        <strong>Curriculum & Road Signs</strong><br /><br />
         <img src="public/brand/image_learn.png" alt="Curriculum & Road Signs Learning" width="100%" />
       </td>
       <td width="33.3%" align="center">
-        <strong>📝 Interactive Practice & Quizzes</strong><br /><br />
-        <img src="public/brand/image_qa_practice.png" alt="Interactive QA Practice & Mock Exam" width="100%" />
+        <strong>Interactive Practice & Quizzes</strong><br /><br />
+        <img src="public/brand/image_qa_practice.png" alt="Interactive Practice Questions and Quizzes" width="100%" />
       </td>
       <td width="33.3%" align="center">
-        <strong>🏆 Solo Driver & Leaderboards</strong><br /><br />
+        <strong>Solo Driver & Leaderboards</strong><br /><br />
         <img src="public/brand/image_rank.png" alt="Gamification & License Plate Ranking" width="100%" />
       </td>
     </tr>
@@ -40,18 +36,15 @@ Kesararam With Digital is a bilingual (Khmer and English) digital road safety ed
 </div>
 
 The platform includes:
-- **Comprehensive Bilingual Curriculum**: 8 official road safety categories covering 247 traffic signs and 5,925 validated questions in both Khmer and English.
-- **Interactive GameKit**: Engaging mini-games (Sign Connect, Tick Sign, Word Bank, Traffic Commander) designed for interactive classroom practice.
-- **Real-Time Multiplayer Challenges**: Classroom challenge lobbies enabling teachers to host live quizzes with instant scoring and leaderboards.
-- **Role-Based Architecture**: Dedicated interfaces for Students, Teachers, Content Staff, and Platform Administrators.
 
----
+* **Bilingual curriculum**: Road safety learning materials, traffic signs, and practice questions in Khmer and English.
+* **Interactive GameKit**: Learning activities including Sign Connect, Tick Sign, Word Bank, and Traffic Commander for classroom practice.
+* **Live Multiplayer Challenges**: Classroom challenge lobbies enabling teachers to host live quizzes with instant scoring and leaderboards.
+* **Role Based Architecture**: Dedicated interfaces for Students, Teachers, Content Staff, and Platform Administrators.
 
-## Proprietary Platform & Mission
+## Repository and License
 
-Kesararam With Digital is a proprietary educational initiative developed to advance road safety education and traffic law awareness across Cambodia. All curriculum materials, interactive mini-games, design systems, and source code are proprietary assets reserved exclusively for Kesararam With Digital.
-
----
+This repository is publicly visible. Kesararam With Digital remains a proprietary educational initiative, and its source code, assets, and content are subject to the [LICENSE](LICENSE). It is not distributed under an open source license. Development and contributions are managed by the authorized project team.
 
 ## Sponsorship and Sustainability
 
@@ -59,44 +52,36 @@ To keep this platform freely accessible for schools, maintain cloud database inf
 
 Organizations, educational foundations, and individual sponsors interested in supporting server hosting, content development, or community workshops can connect with us:
 
-- **Website**: [kesararamwithdigital.tech](https://kesararamwithdigital.tech)
-- **Official Email**: [kesararamwithdigital@gmail.com](mailto:kesararamwithdigital@gmail.com)
-- **Project Inquiries**: Contact the Kesararam With Digital team through our official email or website.
-
----
+* **Website**: [kesararamwithdigital.tech](https://kesararamwithdigital.tech)
+* **Official Email**: [kesararamwithdigital@gmail.com](mailto:kesararamwithdigital@gmail.com)
+* **Project Inquiries**: Contact the Kesararam With Digital team through our official email or website.
 
 ## Technology Stack
 
-- **Framework**: Next.js 15 (App Router)
-- **UI Library**: React 19, Tailwind CSS, Lucide Icons
-- **Database**: Neon Serverless PostgreSQL
-- **ORM / Query Builder**: Drizzle ORM
-- **Authentication**: Stateless Jose JWT cookies with role-based routing
-- **Testing**: Vitest for unit and integration testing
+* **Framework**: Next.js 15 (App Router)
+* **UI Library**: React 19, Tailwind CSS, Lucide Icons
+* **Database**: Neon Serverless PostgreSQL
+* **ORM / Query Builder**: Drizzle ORM
+* **Authentication**: Stateless Jose JWT cookies with routing based on user roles
+* **Testing**: Vitest for automated tests
 
----
-
-## Background and Recognition
+## Project Background and Recognition
 
 Kesararam With Digital was founded by a team of young Cambodian female students from Siem Reap as a **Technovation Girls 2026** project (Team #50777).
 
-- **National Champion (1st Place · Junior Division)**: Technovation Girls Cambodia 2026 Finals at the American University of Phnom Penh (AUPP).
-- **Global Semifinalist**: Selected by Technovation Worldwide HQ as one of only three teams representing Cambodia in the Global Semifinals.
-- **United Nations SDG Alignment**: Aligned with **SDG 4 (Quality Education)** and **SDG 11 (Sustainable Cities and Communities)**.
+* **National Champion (1st Place · Junior Division)**: Technovation Girls Cambodia 2026 Finals at the American University of Phnom Penh (AUPP).
+* **Global Semifinalist**: Selected by Technovation Worldwide HQ as one of only three teams representing Cambodia in the Global Semifinals.
+* **United Nations SDG Alignment**: Aligned with **SDG 4 (Quality Education)** and **SDG 11 (Sustainable Cities and Communities)**.
 
----
+## Development and Contributions
 
-## Development & Contributions
+Development, maintenance, and content releases are managed by the authorized Kesararam With Digital project team.
 
-This repository is private and proprietary. Internal contributions, codebase maintenance, and content releases are managed exclusively by the authorized Kesararam With Digital development team. Please refer to [CONTRIBUTING.md](CONTRIBUTING.md) for internal guidelines and [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).
-
----
+See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidelines, [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) for community expectations, and [SECURITY.md](SECURITY.md) for private vulnerability reporting.
 
 ## License
 
-This project is proprietary and confidential. All rights reserved. See [LICENSE](LICENSE).
-
----
+This project is proprietary. All rights reserved. See [LICENSE](LICENSE).
 
 © 2026 Kesararam With Digital • វិថី សុវត្ថិភាព The Way of Safety  
 Kesararam Primary School, Krong Siem Reap 17000, Cambodia  
