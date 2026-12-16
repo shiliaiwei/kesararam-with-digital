@@ -1,5 +1,6 @@
 "use client";
 
+import { contactEmail, contactHref } from "@/lib/public-contact";
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import {
@@ -14,6 +15,7 @@ import {
   Sparkles,
   ArrowRight,
   MessageCircle,
+  Mail,
   Star,
   TrendingDown,
   Lock,
@@ -793,6 +795,21 @@ export function PricingCards({ lang = "en" }: PricingCardsProps) {
                     <p className="text-[10px] text-blue-300">@kesararamwithdigital</p>
                   </div>
                 </a>
+
+                {contactEmail && (
+                  <a
+                    href={contactHref}
+                    className="flex items-center gap-3 px-3 py-2.5 md:px-4 md:py-3 bg-purple-600/10 border border-purple-500/30 rounded-xl hover:border-purple-400 transition-colors"
+                  >
+                    <Mail size={18} className="text-purple-400 shrink-0" />
+                    <div className="text-left">
+                      <p className="text-xs font-black text-white" style={khFont}>
+                        {kh ? "ផ្ញើតាម អ៊ីមែល" : "Send via Email"}
+                      </p>
+                      <p className="text-[10px] text-purple-300">{contactEmail}</p>
+                    </div>
+                  </a>
+                )}
 
                 {/* Stripe card payment — beta, launching after next month (Aug 2026) */}
                 <div className="flex items-center justify-between px-3 py-2.5 md:px-4 md:py-3 bg-zinc-900 border border-zinc-800 rounded-xl">

@@ -1,5 +1,6 @@
 "use client";
 
+import { contactHref, contactLabel, contactText } from "@/lib/public-contact";
 import { useState, useEffect, useRef } from "react";
 import { 
   User, 
@@ -220,7 +221,7 @@ export function SettingsContent() {
   const handleSave = async () => {
     const isPrivacySave = activeTab === "privacy";
     if (daysLeft > 0 && !isPrivacySave) {
-      alert(`Please wait another ${daysLeft} days before saving changes. For any trouble, contact support via https://t.me/kesararamwithdigital. / សូមរង់ចាំ ${daysLeft} ថ្ងៃទៀត មុនពេលរក្សាទុកការផ្លាស់ប្តូរ។ បើមានបញ្ហាសូមទាក់ទងក្រុមការងារគាំទ្រតាមរយៈ Telegram @kesararamwithdigital។`);
+      alert(`Please wait another ${daysLeft} days before saving changes. For any trouble, contact support via ${contactText}. / សូមរង់ចាំ ${daysLeft} ថ្ងៃទៀត មុនពេលរក្សាទុកការផ្លាស់ប្តូរ។ បើមានបញ្ហាសូមទាក់ទងក្រុមការងារគាំទ្រតាមរយៈ ${contactText}។`);
       return;
     }
 
@@ -363,7 +364,7 @@ export function SettingsContent() {
         <div className="bg-yellow-50 border-4 border-[#eab308] p-4 shadow-[4px_4px_0_#000] flex items-center gap-3 animate-pulse">
           <Lock className="text-[#eab308] flex-shrink-0" size={24} />
           <div className="font-bold text-sm text-black leading-relaxed">
-            For security, you must wait <span className="text-orange-600 font-black">{daysLeft} days</span> after signing up before you can modify your profile settings or email. For any trouble, contact support via <a href="https://t.me/kesararamwithdigital" className="underline font-black hover:text-blue-700 font-mono">Telegram</a>. / ដើម្បីសុវត្ថិភាព អ្នកត្រូវរង់ចាំយ៉ាងហោចណាស់ <span className="text-orange-600 font-black">{daysLeft} ថ្ងៃ</span> បន្ទាប់ពីចុះឈ្មោះ មុននឹងកែប្រែព័ត៌មានគណនី ឬអ៊ីមែល។ បើមានបញ្ហាសូមទាក់ទងក្រុមការងារគាំទ្រ <a href="https://t.me/kesararamwithdigital" className="underline font-black hover:text-blue-700 font-mono">Telegram</a> ៕
+            For security, you must wait <span className="text-orange-600 font-black">{daysLeft} days</span> after signing up before you can modify your profile settings or email. For any trouble, contact support via <a href={contactHref} className="underline font-black hover:text-blue-700 font-mono">{contactLabel}</a>. / ដើម្បីសុវត្ថិភាព អ្នកត្រូវរង់ចាំយ៉ាងហោចណាស់ <span className="text-orange-600 font-black">{daysLeft} ថ្ងៃ</span> បន្ទាប់ពីចុះឈ្មោះ មុននឹងកែប្រែព័ត៌មានគណនី ឬអ៊ីមែល។ បើមានបញ្ហាសូមទាក់ទងក្រុមការងារគាំទ្រ <a href={contactHref} className="underline font-black hover:text-blue-700 font-mono">{contactLabel}</a> ៕
           </div>
         </div>
       )}

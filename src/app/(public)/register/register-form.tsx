@@ -1,5 +1,6 @@
 "use client";
 
+import { contactHref, contactLabel } from "@/lib/public-contact";
 import { Suspense, useState, useActionState, useEffect, useRef } from "react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
@@ -834,8 +835,8 @@ function RegisterFormInner() {
           </p>
           <p className="text-[10px] text-zinc-400">
             {kh ? "ត្រូវការជំនួយ? ទាក់ទងផ្នែកគាំទ្រ៖ " : "Need help? Contact support: "}
-            <a href="https://t.me/kesararamwithdigital" className="font-bold text-zinc-600 hover:underline hover:text-black transition-colors font-mono">
-              Telegram
+            <a href={contactHref} className="font-bold text-zinc-600 hover:underline hover:text-black transition-colors font-mono">
+              {contactLabel}
             </a>
           </p>
         </div>

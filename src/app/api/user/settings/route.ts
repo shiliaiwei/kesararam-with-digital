@@ -1,3 +1,4 @@
+import { contactText } from "@/lib/public-contact";
 import { NextRequest, NextResponse } from "next/server";
 import { db } from "@/lib/db";
 import { users, classes, classEnrollments, inviteCodes } from "@/db/schema";
@@ -174,7 +175,7 @@ export async function PUT(request: NextRequest) {
       if (accountAgeMs < SIXTY_DAYS) {
         const daysLeft = Math.ceil((SIXTY_DAYS - accountAgeMs) / (24 * 60 * 60 * 1000));
         return NextResponse.json({
-          error: `For security, you must wait at least 60 days after signing up before you can modify your profile settings or email (${daysLeft} days remaining). For any trouble, contact support via https://t.me/kesararamwithdigital. / ដើម្បីសុវត្ថិភាព អ្នកត្រូវរង់ចាំយ៉ាងហោចណាស់ ៦០ ថ្ងៃ បន្ទាប់ពីចុះឈ្មោះ មុននឹងកែប្រែព័ត៌មានគណនី ឬអ៊ីមែល (នៅសល់ ${daysLeft} ថ្ងៃ)។ បើមានបញ្ហាសូមទាក់ទងមកកាន់ក្រុមការងារគាំទ្រតាមរយៈ Telegram @kesararamwithdigital។`
+          error: `For security, you must wait at least 60 days after signing up before you can modify your profile settings or email (${daysLeft} days remaining). For any trouble, contact support via ${contactText}. / ដើម្បីសុវត្ថិភាព អ្នកត្រូវរង់ចាំយ៉ាងហោចណាស់ ៦០ ថ្ងៃ បន្ទាប់ពីចុះឈ្មោះ មុននឹងកែប្រែព័ត៌មានគណនី ឬអ៊ីមែល (នៅសល់ ${daysLeft} ថ្ងៃ)។ បើមានបញ្ហាសូមទាក់ទងមកកាន់ក្រុមការងារគាំទ្រតាមរយៈ ${contactText}។`
         }, { status: 400 });
       }
     }
