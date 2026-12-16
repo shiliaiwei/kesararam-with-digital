@@ -197,6 +197,32 @@ export function Footer() {
             <span className="text-zinc-300">•</span>
             <a href="https://kesararamwithdigital.vercel.app" target="_blank" rel="noopener noreferrer" className="hover:text-black hover:underline transition-colors">kesararamwithdigital.vercel.app</a>
           </p>
+          <aside
+            lang={kh ? "km" : "en"}
+            className="my-4 flex w-full max-w-4xl flex-col items-center gap-4 border-2 border-black bg-yellow-50 p-4 shadow-[3px_3px_0_#000] md:flex-row md:gap-6 md:p-5 md:text-left"
+            style={kf}
+          >
+            <div className="min-w-0">
+              <strong className="block text-base font-black leading-relaxed text-black">
+                {kh ? "ចូលរួមរក្សាមេរៀនសុវត្ថិភាពចរាចរណ៍ឱ្យនៅតែឥតគិតថ្លៃ" : "Help keep road safety lessons free"}
+              </strong>
+              <p className="mt-1 text-sm leading-6 text-zinc-800 [overflow-wrap:anywhere]">
+                {kh ? (
+                  <>ឈ្មោះដែន <b>kesararamwithdigital.tech</b> នឹងផុតកំណត់ក្នុងពេលឆាប់ៗនេះ។ ការគាំទ្ររបស់អ្នកជួយយើងបន្តសុពលភាពឈ្មោះដែន កែលម្អមេរៀន និងបន្តផ្តល់ឱកាសឱ្យសិស្សនៅកម្ពុជា និងជុំវិញពិភពលោកបានរៀនដោយឥតគិតថ្លៃ។</>
+                ) : (
+                  <>Our domain <b>kesararamwithdigital.tech</b> expires soon. Your support helps us renew it, improve our lessons and keep them free for students in Cambodia and around the world.</>
+                )}
+              </p>
+            </div>
+            <a
+              href={contactEmail
+                ? `${contactHref}?subject=${encodeURIComponent(kh ? "ការគាំទ្រការបន្តសុពលភាពឈ្មោះដែន" : "Support for domain renewal")}`
+                : contactHref}
+              className="nb-btn inline-flex min-h-11 max-w-full shrink-0 items-center justify-center bg-yellow-400 px-4 py-2 text-center text-sm font-bold leading-6 text-black focus-visible:outline-2 focus-visible:outline-offset-4"
+            >
+              {kh ? "ទាក់ទងយើងដើម្បីចូលរួមគាំទ្រ" : "Contact us to help"}
+            </a>
+          </aside>
           <p className="text-[10px] md:text-[11px] text-zinc-400 font-normal mt-1.5 max-w-3xl leading-relaxed" style={kf}>
             គម្រោងនេះបង្កើតឡើងសម្រាប់គោលបំណងអប់រំសាធារណៈ · Created for Public Educational Purposes | Not affiliated with MPWT, Traffic Police, National Police, or MOI | Support our project • We welcome collaborations
           </p>
