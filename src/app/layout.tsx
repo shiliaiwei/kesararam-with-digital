@@ -156,7 +156,6 @@ const structuredData = {
       slogan: "Learn the road. Stay safe. In Khmer and English.",
       description:
         "Kesararam With Digital (Kesararam With Digital) is Cambodia's free, fully bilingual (Khmer & English) road-safety education platform — teaching traffic signs, road rules, and safe road-use theory through interactive lessons, quizzes, and live multiplayer games.",
-      email: "kesararamwithdigital@gmail.com",
       foundingDate: "2025",
       knowsLanguage: ["km", "en"],
       areaServed: { "@type": "Country", name: "Cambodia" },

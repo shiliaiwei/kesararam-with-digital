@@ -98,21 +98,6 @@ export function Footer() {
             </h4>
 
             <div className="flex flex-wrap gap-3 mb-6">
-              {/* Email — green */}
-              <a href="mailto:kesararamwithdigital@gmail.com"
-                className="group relative flex items-center justify-center w-10 h-10 border-2 border-black transition-all duration-150 hover:-translate-x-0.5 hover:-translate-y-0.5"
-                style={{ background: "#22c55e", boxShadow: "3px 3px 0 #000" }}
-                aria-label="Email">
-                <svg viewBox="0 0 24 24" fill="none" className="w-5 h-5" stroke="#fff" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
-                  <rect x="2" y="4" width="20" height="16" rx="2" />
-                  <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
-                </svg>
-                {/* Tooltip */}
-                <span className="absolute -top-8 left-1/2 -translate-x-1/2 bg-black text-white text-[9px] font-black px-2 py-0.5 whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity pointer-events-none">
-                  Gmail
-                </span>
-              </a>
-
               {/* Telegram — blue */}
               <a href="https://t.me/kesararamwithdigital" target="_blank" rel="noopener noreferrer"
                 className="group relative flex items-center justify-center w-10 h-10 border-2 border-black transition-all duration-150 hover:-translate-x-0.5 hover:-translate-y-0.5"

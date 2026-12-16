@@ -834,8 +834,8 @@ function RegisterFormInner() {
           </p>
           <p className="text-[10px] text-zinc-400">
             {kh ? "ត្រូវការជំនួយ? ទាក់ទងផ្នែកគាំទ្រ៖ " : "Need help? Contact support: "}
-            <a href="mailto:kesararamwithdigital@gmail.com" className="font-bold text-zinc-600 hover:underline hover:text-black transition-colors font-mono">
-              kesararamwithdigital@gmail.com
+            <a href="https://t.me/kesararamwithdigital" className="font-bold text-zinc-600 hover:underline hover:text-black transition-colors font-mono">
+              Telegram
             </a>
           </p>
         </div>
