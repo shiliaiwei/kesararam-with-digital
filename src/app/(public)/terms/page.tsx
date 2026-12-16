@@ -110,8 +110,8 @@ export default function TermsPage() {
               <Link href="/about" className="hover:text-zinc-700 transition-colors" style={kf}>
                 {kh ? "អំពីយើង" : "About"}
               </Link>
-              <a href="mailto:kesararamwithdigital@gmail.com" className="hover:text-zinc-700 transition-colors">
-                kesararamwithdigital@gmail.com
+              <a href="https://t.me/kesararamwithdigital" className="hover:text-zinc-700 transition-colors">
+                Telegram
               </a>
             </div>
           </div>
