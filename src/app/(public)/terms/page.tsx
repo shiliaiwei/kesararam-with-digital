@@ -1,5 +1,6 @@
 "use client";
 
+import { contactHref, contactLabel } from "@/lib/public-contact";
 import Link from "next/link";
 import { useState, useEffect } from "react";
 import { useLang } from "@/context/lang-context";
@@ -110,8 +111,8 @@ export default function TermsPage() {
               <Link href="/about" className="hover:text-zinc-700 transition-colors" style={kf}>
                 {kh ? "អំពីយើង" : "About"}
               </Link>
-              <a href="https://t.me/kesararamwithdigital" className="hover:text-zinc-700 transition-colors">
-                Telegram
+              <a href={contactHref} className="hover:text-zinc-700 transition-colors">
+                {contactLabel}
               </a>
             </div>
           </div>

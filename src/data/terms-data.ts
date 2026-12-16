@@ -1,3 +1,4 @@
+import { contactText } from "@/lib/public-contact";
 // ── 10 sections verbatim from KWD_លក្ខខណ្ឌប្រើប្រាស់.txt ──────────────────
 export interface TermSection {
   id: string;
@@ -75,7 +76,7 @@ export const SECTIONS: TermSection[] = [
     id: "s10",
     num: "១០",
     heading: { kh: "ទំនាក់ទំនង", en: "Contact Us" },
-    kh: "ប្រសិនបើមានចម្ងល់ សូមទាក់ទងតាម Telegram @kesararamwithdigital។",
-    en: "If you have questions, please contact us on Telegram at @kesararamwithdigital.",
+    kh: `ប្រសិនបើមានចម្ងល់ សូមទាក់ទងតាម ${contactText}។`,
+    en: `If you have questions, please contact us via ${contactText}.`,
   },
 ];

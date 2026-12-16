@@ -1,5 +1,6 @@
 "use client";
 
+import { contactHref, contactLabel, contactText } from "@/lib/public-contact";
 import Link from "next/link";
 import { useState, useEffect } from "react";
 import { useLang } from "@/context/lang-context";
@@ -66,8 +67,8 @@ const SECTIONS = [
     id: "s9",
     num: "៩",
     heading: { kh: "ការផ្លាស់ប្ដូរ និងទំនាក់ទំនង", en: "Changes & Contact" },
-    kh: "យើងអាចធ្វើបច្ចុប្បន្នភាពគោលការណ៍នេះបានគ្រប់ពេល; ការប្រើប្រាស់បន្តមានន័យថាការទទួលយកគោលការណ៍ថ្មី។ សម្រាប់សំណួរទាក់ទងភាពឯកជន សូមទំនាក់ទំនងតាម Telegram @kesararamwithdigital។",
-    en: "We may update this policy at any time; continued use of the platform constitutes acceptance of the revised policy. For privacy-related enquiries, please contact us on Telegram at @kesararamwithdigital.",
+    kh: `យើងអាចធ្វើបច្ចុប្បន្នភាពគោលការណ៍នេះបានគ្រប់ពេល; ការប្រើប្រាស់បន្តមានន័យថាការទទួលយកគោលការណ៍ថ្មី។ សម្រាប់សំណួរទាក់ទងភាពឯកជន សូមទំនាក់ទំនងតាម ${contactText}។`,
+    en: `We may update this policy at any time; continued use of the platform constitutes acceptance of the revised policy. For privacy-related enquiries, please contact us via ${contactText}.`,
   },
 ];
 
@@ -174,8 +175,8 @@ export default function PrivacyPage() {
               <Link href="/about" className="hover:text-zinc-700 transition-colors" style={kf}>
                 {kh ? "អំពីយើង" : "About"}
               </Link>
-              <a href="https://t.me/kesararamwithdigital" className="hover:text-zinc-700 transition-colors">
-                Telegram
+              <a href={contactHref} className="hover:text-zinc-700 transition-colors">
+                {contactLabel}
               </a>
             </div>
           </div>
