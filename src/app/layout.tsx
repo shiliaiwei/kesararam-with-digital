@@ -279,6 +279,7 @@ export default function RootLayout({
   return (
     <html lang="en" className="lang-en" suppressHydrationWarning>
       <head>
+        <meta name="facebook-domain-verification" content="437iie8xh5y7rtqjea4s525c9u4nic" />
         <meta name="tiktok-developers-site-verification" content="3CQj09zgdMub7GIYNNNGsoPpSNef8Prg" />
         <link rel="icon" type="image/png" sizes="32x32" href="/brand/kwd-green.png" />
         <link rel="apple-touch-icon" sizes="180x180" href="/icons/apple-touch-icon.png" />
