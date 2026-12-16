@@ -30,7 +30,26 @@ export async function signToken(payload: Omit<JWTPayload, "iat" | "exp">) {
 
 export async function verifyToken(token: string): Promise<JWTPayload | null> {
   try {
-    const { payload } = await jwtVerify(token, getSecret());
+    const { payload } = await jwtVerify(token, getSecret(), {
+      algorithms: ["HS256"],
+      requiredClaims: ["iat", "exp"],
+    });
+    const roles: readonly string[] = ["student", "teacher", "admin", "staff"];
+    if (
+      typeof payload.id !== "number" ||
+      !Number.isSafeInteger(payload.id) ||
+      payload.id <= 0 ||
+      typeof payload.email !== "string" ||
+      typeof payload.name !== "string" ||
+      typeof payload.role !== "string" ||
+      !roles.includes(payload.role) ||
+      typeof payload.iat !== "number" ||
+      typeof payload.exp !== "number" ||
+      payload.scope !== undefined ||
+      (payload.avatar !== undefined && payload.avatar !== null && typeof payload.avatar !== "string")
+    ) {
+      return null;
+    }
     return payload as unknown as JWTPayload;
   } catch {
     return null;

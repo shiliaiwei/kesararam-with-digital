@@ -19,12 +19,6 @@ export async function GET() {
     const apiKey = process.env.CLOUDINARY_API_KEY;
     const apiSecret = process.env.CLOUDINARY_API_SECRET;
     
-    console.log("Config:", {
-      cloud_name: cloudName || "MISSING",
-      api_key: apiKey ? "SET" : "MISSING",
-      api_secret: apiSecret ? "SET" : "MISSING",
-    });
-
     if (!cloudName || !apiKey || !apiSecret) {
       console.error("Missing Cloudinary credentials");
       return NextResponse.json(
@@ -89,12 +83,12 @@ export async function GET() {
       });
       
       console.log(`Found ${result?.resources?.length ?? 0} images in kwd/ folder`);
-    } catch (err) {
-      console.error("Failed to fetch from kwd/ folder:", err);
+    } catch {
+      console.error("Slide images could not be loaded");
       return NextResponse.json(
         { 
           error: "Failed to fetch images from kwd folder",
-          details: err instanceof Error ? err.message : "Unknown error",
+          details: "Please try again later",
           images: [],
         },
         { status: 500 }
@@ -140,12 +134,11 @@ export async function GET() {
       total: imageUrls.length,
       source: `kwd/ folder (${imageUrls.length} images, randomized)`,
     });
-  } catch (error) {
-    console.error("Error fetching Slide images:", error);
-    const errMsg = error instanceof Error ? error.message : String(error);
+  } catch {
+    console.error("Slide images could not be loaded");
     return NextResponse.json(
       { 
-        error: errMsg || "Failed to fetch images",
+        error: "Failed to fetch images",
         details: "",
         images: [],
       },

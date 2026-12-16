@@ -17,7 +17,6 @@ export interface TeamMember {
   accessPrivileges: string[];
   bio: string;
   bioKh: string;
-  email?: string;
 }
 
 export const TEAM_MEMBERS: TeamMember[] = [
@@ -60,7 +59,6 @@ export const TEAM_MEMBERS: TeamMember[] = [
     specialtyKh: "មាតិការ និងការស្រាវជ្រាវ",
     bio: "Responsible for content creation and research, ensuring accuracy across the platform.",
     bioKh: "អ្នកគិតច្នៃប្រឌិតដែលផ្តោតលើបទពិសោធន៍អ្នកប្រើប្រាស់និងការរចនាកម្មវិធី។",
-    email: "kanikachantha87@gmail.com",
   },
   {
     id: "roza-neun",
@@ -81,7 +79,6 @@ export const TEAM_MEMBERS: TeamMember[] = [
     specialtyKh: "មាតិកា និងរចនា",
     bio: "Supports content and design, making the platform clear, useful, and visually consistent.",
     bioKh: "អ្នករៀនដ៏ចំណាន ដែលស្វែងយល់ពី AI និងគំនិតការរៀនម៉ាស៊ីន។",
-    email: "rozaneun@gmail.com",
   },
   {
     id: "lin-many",
@@ -102,7 +99,6 @@ export const TEAM_MEMBERS: TeamMember[] = [
     specialtyKh: "មាតិកា និងតេស្ត",
     bio: "Supports content and testing, helping keep the platform accurate and reliable.",
     bioKh: "អ្នកស្រាវជ្រាវក្រុមនិងអ្នកវិភាគទិន្នន័យដែលមានជំនាញដោះស្រាយបញ្ហាខ្លាំង។",
-    email: "limany2025@gmail.com",
   },
   {
     id: "sun-runamara",
@@ -123,7 +119,6 @@ export const TEAM_MEMBERS: TeamMember[] = [
     specialtyKh: "ធានាគុណភាព និងតេស្ត",
     bio: "Helps test and validate features to ensure smooth, bug-free experiences for all users.",
     bioKh: "ចូលចិត្តបង្កើតកម្មវិធីដែលបង្កើតភាពខុសគ្នានៅក្នុងសហគមន៍។",
-    email: "smartanimals0000@gmail.com",
   },
   {
     id: "piseth-pheap",

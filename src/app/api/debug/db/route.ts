@@ -1,9 +1,9 @@
 import { NextResponse } from "next/server";
+import { getDiagnosticAccessError } from "@/lib/diagnostic-access";
 
 export async function GET() {
-  if (process.env.NODE_ENV === "production") {
-    return NextResponse.json({ error: "Not found" }, { status: 404 });
-  }
+  const accessError = await getDiagnosticAccessError();
+  if (accessError) return accessError;
 
   try {
     const dbUrl = (process.env.DATABASE_URL ?? "").replace(/^['"]+|['"]+$/g, "");
@@ -17,7 +17,6 @@ export async function GET() {
     // Test topics table exists
     const r2 = await sql`SELECT COUNT(*)::int as c FROM topics`;
     // Test nested sql fragment
-    const userId = 1;
     const r3 = await sql`SELECT id FROM topics WHERE 1=1 ${sql`AND id > 0`} LIMIT 1`;
 
     return NextResponse.json({
@@ -25,7 +24,7 @@ export async function GET() {
       basic: r1[0],
       topicsCount: r2[0].c,
       nestedSql: r3.length >= 0 ? "works" : "empty",
-    });
+    }, { headers: { "Cache-Control": "no-store" } });
   } catch (e: unknown) {
     return NextResponse.json({
       ok: false,

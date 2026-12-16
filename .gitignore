@@ -29,6 +29,14 @@ next-env.d.ts
 *.pem
 *.key
 *.cert
+*.p12
+*.pfx
+*.jks
+*.keystore
+id_rsa
+id_dsa
+id_ecdsa
+id_ed25519
 
 # misc & OS files
 .DS_Store
@@ -83,12 +91,15 @@ scratch/
 /data/
 /src/app/videoads/
 
-# Student login credentials — plaintext passwords, never commit
+# Student login credentials contain plaintext passwords and must never be committed.
 /scripts/generated_credentials.txt
 /scripts/archive/generated_credentials.txt
 /Grade5_Student_Credentials_JVNUPL.html
 /Grade5_Student_Credentials_JVNUPL.xlsx
 /Grade5_Student_Logins_KH.html
+generated_credentials.*
+Grade*_Student_Credentials*
+Grade*_Student_Logins*
 
 # OpenNext
 .open-next

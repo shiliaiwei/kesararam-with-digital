@@ -18,6 +18,15 @@ export async function GET(req: NextRequest) {
     return NextResponse.json({ error: "Unknown member" }, { status: 403 });
   }
 
-  const token = await generateProfileToken(memberId, imageUrl);
-  return NextResponse.json({ token, expiresIn: 3600 });
+  try {
+    const token = await generateProfileToken(memberId, imageUrl);
+    return NextResponse.json({ token, expiresIn: 3600 }, {
+      headers: { "Cache-Control": "no-store" },
+    });
+  } catch {
+    return NextResponse.json(
+      { error: "Profile links are temporarily unavailable" },
+      { status: 503, headers: { "Cache-Control": "no-store" } },
+    );
+  }
 }
