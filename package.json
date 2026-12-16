@@ -116,7 +116,7 @@
     "path-to-regexp": ">=8.0.0",
     "esbuild": ">=0.28.1",
     "postcss": ">=8.5.23",
-    "hono": ">=4.13.14",
+    "hono": "^4.13.16",
     "@hono/node-server": ">=2.1.6",
     "ip-address": ">=10.7.4",
     "jsbn": ">=1.2.0",
@@ -147,13 +147,14 @@
     "source-map-js": ">=1.2.2",
     "@modelcontextprotocol/sdk": ">=1.31.0",
     "ws@8": "^8.23.0",
+    "cross-spawn@7": "^7.1.1",
     "terser@5": "^5.51.3"
   },
   "resolutions": {
     "path-to-regexp": ">=8.0.0",
     "esbuild": ">=0.28.1",
     "postcss": ">=8.5.23",
-    "hono": ">=4.13.14",
+    "hono": "^4.13.16",
     "@hono/node-server": ">=2.1.6",
     "ip-address": ">=10.7.4",
     "jsbn": ">=1.2.0",
@@ -184,6 +185,7 @@
     "source-map-js": ">=1.2.2",
     "@modelcontextprotocol/sdk": ">=1.31.0",
     "ws@8": "^8.23.0",
+    "cross-spawn@7": "^7.1.1",
     "terser@5": "^5.51.3"
   },
   "pnpm": {
@@ -191,7 +193,7 @@
       "path-to-regexp": ">=8.0.0",
       "esbuild": ">=0.28.1",
       "postcss": ">=8.5.23",
-      "hono": ">=4.13.14",
+      "hono": "^4.13.16",
       "@hono/node-server": ">=2.1.6",
       "ip-address": ">=10.7.4",
       "jsbn": ">=1.2.0",
@@ -222,6 +224,7 @@
       "source-map-js": ">=1.2.2",
       "@modelcontextprotocol/sdk": ">=1.31.0",
       "ws@8": "^8.23.0",
+      "cross-spawn@7": "^7.1.1",
       "terser@5": "^5.51.3"
     }
   },
