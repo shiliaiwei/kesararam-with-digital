@@ -4,6 +4,7 @@
 
 **The Way of Safety · វិថី សុវត្ថិភាព**
 
+ជើងឯកជាតិ (ពានរង្វាន់លេខ១ ផ្នែកជូនីយ័រ) វគ្គផ្តាច់ព្រ័ត្រ Technovation Girls Cambodia 2026 នៅសាកលវិទ្យាល័យអាមេរិកាំងភ្នំពេញ (AUPP)
 <br />
 
 <img src="public/brand/image_coverkh.png" alt="Kesararam With Digital Platform Cover" width="100%" />
